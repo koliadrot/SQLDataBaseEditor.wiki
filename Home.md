@@ -6,7 +6,7 @@
 ![image](https://github.com/koliadrot/SQLDataBaseEditor/assets/31155244/2a8bda60-fd5f-4741-9ec1-7730ba95ddd8)
 
 2. Переходим в корневую папку скаченного проекта и идем в папку сборки Your_Path_To_Project\bin\(Debug или Release);
-3. **Обязательно** добавляем конфигурационный файл [DataBaseConfigs](https://github.com/koliadrot/SQLDataBaseEditor/blob/develop/DataBaseConfigs.json);
+3. **Обязательно** добавляем конфигурационный файл [DataBaseConfigs](https://github.com/koliadrot/SQLDataBaseEditor/blob/master/DataBaseConfigs.json);
 4. Редактируем необходимые под собственную таблицу:
    - Id - название таблицы;
    - RootPath - корневой путь до данных;
